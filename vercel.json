@@ -1,0 +1,6 @@
+{
+  "version": 2,
+  "routes": [
+    { "src": "/send-telegram", "dest": "/api/send-telegram.js" }
+  ]
+}
